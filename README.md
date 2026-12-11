@@ -324,6 +324,50 @@ All practical security testing should be conducted within controlled environment
 
 ---
 
+
+
+---
+
+# 🦈 Wireshark SOC Analyst Labs
+
+As an extension of the Week 1 cybersecurity laboratory setup, I completed **five practical Wireshark SOC labs** from the Networkwalks *Week 1 – Wireshark Project Module (Extra)*.
+
+These browser-based exercises involved analysing supplied network captures and completing practical investigation tasks.
+
+## 🎯 Labs Completed
+
+| # | SOC Lab | Practical Focus | Evidence |
+|---|---|---|---|
+| 1 | [Identify the Attacker's IP](https://networkwalks.com/wireshark-lab3/) | Analysing packet traffic to identify the attacker's IP address. | [View Screenshot](Wireshark-SOC-Labs/Lab%201%20Result%20-%20Tanaka%20Mushedhe.png) |
+| 2 | [Follow TCP Stream 1](https://networkwalks.com/wireshark-lab4/) | Reconstructing a TCP conversation and examining the data exchanged. | [View Screenshot](Wireshark-SOC-Labs/Lab%202%20Result%20-%20Tanaka%20Mushedhe.png) |
+| 3 | [Follow TCP Stream, Part 2](https://networkwalks.com/wireshark-lab5/) | Using Follow TCP Stream on another capture to locate hidden data. | [View Screenshot](Wireshark-SOC-Labs/Lab%203%20Result%20-%20Tanaka%20Mushedhe.png) |
+| 4 | [HTTP Plain Text Credentials](https://networkwalks.com/wireshark-lab6/) | Inspecting HTTP traffic to identify credentials transmitted in clear text. | [View Screenshot](Wireshark-SOC-Labs/Wireshark-Lab4-result.png) |
+| 5 | [Catch the Brute Force Attacker](https://networkwalks.com/wireshark-lab7/) | Analysing repeated login attempts to identify brute-force activity and its source. | [View Screenshot](Wireshark-SOC-Labs/Wireshark-Lab5-result.png) |
+
+## 🧠 Skills Practised
+
+- Packet inspection and network traffic analysis using Wireshark.
+- Identifying suspicious source IP addresses from captured traffic.
+- Following and reconstructing TCP streams to understand network conversations.
+- Recognising credentials exposed through unencrypted HTTP communication.
+- Identifying patterns of repeated authentication attempts associated with brute-force activity.
+- Applying a structured investigation approach to network evidence.
+
+## 📸 Practical Evidence
+
+All five result screenshots are stored in the [Wireshark-SOC-Labs folder](Wireshark-SOC-Labs/).
+
+
+
+## 📊 Completion Status
+
+<badge>5/5 Labs Completed — 100%</badge>
+
+All five Wireshark SOC Analyst labs in the project module have been successfully completed. Screenshots are included in the `Wireshark-SOC-Labs` folder as evidence of completion.
+
+> **Ethical practice:** These exercises were completed using the training captures and lab environments provided for the programme. Network traffic should only be captured or analysed on networks and systems you own or are explicitly authorised to test.
+
+
 # 👤 Author
 
 **[Tanaka Mushedhe]**  
